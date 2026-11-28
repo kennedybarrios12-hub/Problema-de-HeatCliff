@@ -34,7 +34,7 @@ g++ src/*.cpp -o sistema_heathcliff
 * **Sin POO:** Se utilizan `struct` y funciones, no clases ni herencia.
 
 ## Declaración de Uso de IA
-Se utilizaron herramientas de Inteligencia Artificial (DeepSeek) como apoyo para la estructuración modular del código, la revisión de sintaxis y la optimización de las validaciones. Todo el código fue revisado, comprendido y adaptado por el equipo.
+Se utilizaron herramientas de Inteligencia Artificial (DeepSeek y ChatGPT) como apoyo para la estructuración modular del código, la revisión de sintaxis y la optimización de las validaciones. Todo el código fue revisado, comprendido y adaptado por el equipo.
 
 ## Integrantes y Responsabilidades (Equipo de 2)
 * **[Kennedy Barrios Rojas]** - Lógica de Productos, Inventario, Validaciones y Documentación (README).
